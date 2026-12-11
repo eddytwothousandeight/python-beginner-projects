@@ -16,7 +16,7 @@ def get_time_of_day(hour):
     else:
         return "Evening"
 
-
+# eddy was here
 # Function to update the time display
 def update_time():
     current_time = strftime("%H:%M:%S %p")
